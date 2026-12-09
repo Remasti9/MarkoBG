@@ -623,6 +623,18 @@ async function loadReviews() {
     status.textContent = T.rev.none;
   }
 }
+function track(event, params) {
+  try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event }, params || {})); } catch (_) {}
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  const href = a.getAttribute('href') || '';
+  const where = (a.closest('section[id], footer, header, .fab-wrap') || {}).id || (a.closest('footer') ? 'footer' : a.classList.contains('fab') ? 'plutajuce-dugme' : '');
+  if (href.startsWith('tel:')) track('phone_click', { link_location: where });
+  else if (href.startsWith('viber:')) track('viber_click', { link_location: where });
+  else if (href.includes('wa.me/')) track('whatsapp_click', { link_location: where });
+}, true);
 const floorIdx = f => Math.max(0, Math.min(6, Number(f) || 0));
 function floorPct(p) {
   const f = Number(p.floor) || 0;
@@ -1097,6 +1109,7 @@ async function submitLead(e) {
 }
 function onSubmitSuccess(r) {
   lastQuote = r;
+  track('generate_lead', { value: r.total, currency: 'RSD', vehicle: r.vehicle, lead_source: 'kalkulator' });
   const ime = $('#leadName').value.trim().split(' ')[0];
   $('#successText').textContent = T.thanks(ime, $('#leadPhone').value.trim());
   $('#modalMeta').textContent = `${fmtVol(r.volume)} · ${T.vehicles[r.vehicle]} · ${fmtKm(state.distance)}`;
