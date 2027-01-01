@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="/assets/style.css?v=deba9313">
+<link rel="stylesheet" href="/assets/style.css?v=02a39b63">
 <style>
 .tab-btn.active { background: rgba(76,195,245,.12); color: #fff; box-shadow: inset 0 0 0 1px rgba(76,195,245,.5); }
 .st-Novo { background: rgba(76,195,245,.12); color: #7dd3fc; border-color: rgba(76,195,245,.4); }
@@ -175,6 +175,9 @@ $('#logoutBtn').addEventListener('click', async () => { if (channel) db.removeCh
 const normStatus = s => STATUSES.includes(s) ? s : (s ? s : 'Novo');
 const stClass = s => 'st-' + normStatus(s).replace('š', 's').replace('Završeno', 'Zavrseno').replace(' ', '-');
 const det = l => { let d = l.detalji; if (typeof d === 'string') { try { d = JSON.parse(d); } catch (e) { d = null; } } return d || {}; };
+const LEAD_SOURCE_LABELS = Object.freeze({ google: 'Google', instagram: 'Instagram', ai: 'AI', brendirano_vozilo: 'Brendirano vozilo', preporuka: 'Preporuka' });
+const referralLabel = v => Object.prototype.hasOwnProperty.call(LEAD_SOURCE_LABELS, v) ? LEAD_SOURCE_LABELS[v] : '';
+const fmtMoveDate = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || '')); return m ? m[3] + '.' + m[2] + '.' + m[1] + '.' : ''; };
 const fmtDate = s => s ? new Date(s).toLocaleString('sr-RS', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
 async function loadLeads() {
   let res = await db.from('leads').select('*').order('created_at', { ascending: false }).limit(1000);
@@ -193,7 +196,7 @@ function renderFilters() {
 function renderList() {
   const q = $('#search').value.trim().toLowerCase();
   const rows = leads.filter(l => (filter === 'sve' || normStatus(l.status) === filter) &&
-    (!q || [l.ime, l.telefon, l.pocetna_adresa, l.krajnja_adresa].join(' ').toLowerCase().includes(q)));
+    (!q || [l.ime, l.telefon, l.pocetna_adresa, l.krajnja_adresa, fmtMoveDate(det(l).datum_selidbe), referralLabel(det(l).izvor_upita)].join(' ').toLowerCase().includes(q)));
   $('#leadList').innerHTML = rows.length ? rows.map(l => {
     const d = det(l);
     return `<button class="lead-row glass !rounded-2xl w-full min-w-0 overflow-hidden text-left p-4 ${selected === l.id ? '!border-acc' : ''} ${!seen.has(String(l.id)) && normStatus(l.status) === 'Novo' ? 'unread' : ''}" data-id="${esc(l.id)}">
@@ -203,6 +206,7 @@ function renderList() {
         <span class="ml-auto shrink-0 text-[11px] font-bold px-2 py-0.5 rounded-md border ${stClass(l.status)}">${esc(normStatus(l.status))}</span>
       </div>
       <div class="mt-1.5 text-xs text-slate-400 truncate">${esc(l.pocetna_adresa || '—')} → ${esc(l.krajnja_adresa || '—')}</div>
+      ${d.datum_selidbe || referralLabel(d.izvor_upita) ? `<div class="mt-1.5 text-xs text-slate-300">${esc([fmtMoveDate(d.datum_selidbe), referralLabel(d.izvor_upita)].filter(Boolean).join(' · '))}</div>` : ''}
       <div class="mt-1.5 flex justify-between gap-2 text-xs"><span class="text-slate-500">${fmtDate(l.created_at)}</span><span class="font-bold text-price tabular shrink-0">${money(l.ukupna_cena)}</span></div>
     </button>`;
   }).join('') : '<div class="text-sm text-slate-500 p-4">Nema zahteva.</div>';
@@ -241,6 +245,8 @@ function renderDetail() {
     <dl class="mt-5 grid sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
       <div><dt class="text-[11px] uppercase tracking-widest text-slate-500">Odakle</dt><dd class="text-white">${esc(l.pocetna_adresa || '—')}</dd><dd class="text-xs text-slate-400">${floor(d.utovar)}</dd></div>
       <div><dt class="text-[11px] uppercase tracking-widest text-slate-500">Dokle</dt><dd class="text-white">${esc(l.krajnja_adresa || '—')}</dd><dd class="text-xs text-slate-400">${floor(d.istovar)}</dd></div>
+      <div><dt class="text-[11px] uppercase tracking-widest text-slate-500">Željeni datum selidbe</dt><dd>${esc(fmtMoveDate(d.datum_selidbe) || 'Nije naveden')}</dd></div>
+      <div><dt class="text-[11px] uppercase tracking-widest text-slate-500">Kako su čuli za nas</dt><dd>${esc(referralLabel(d.izvor_upita) || 'Nije navedeno')}</dd></div>
       <div><dt class="text-[11px] uppercase tracking-widest text-slate-500">Usluga</dt><dd>${esc(d.usluga || '—')}</dd></div>
       <div><dt class="text-[11px] uppercase tracking-widest text-slate-500">Prostor</dt><dd>${esc([d.prostor, d.velicina, l.kvadratura ? l.kvadratura + ' m²' : ''].filter(Boolean).join(' · ') || '—')}</dd></div>
       <div><dt class="text-[11px] uppercase tracking-widest text-slate-500">Ruta</dt><dd>${l.udaljenost_km != null ? esc(l.udaljenost_km) + ' km' : '—'}${d.trajanje_min ? ' · ~' + esc(d.trajanje_min) + ' min' : ''}${d.ruta_izvor ? ' · ' + esc(d.ruta_izvor) : ''}</dd></div>

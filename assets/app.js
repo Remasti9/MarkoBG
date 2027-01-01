@@ -69,6 +69,7 @@ const TXT = {
     needRoute: 'Prvo izračunajte udaljenost rute.',
     errName: 'Unesite ime (najmanje 2 slova).',
     errPhone: 'Unesite ispravan broj telefona (najmanje 8 cifara).',
+    errMoveDate: 'Izaberite današnji ili budući datum selidbe.',
     errSend: 'Slanje nije uspelo. Proverite internet vezu i pokušajte ponovo.',
     errDb: 'Slanje trenutno nije moguće. Pozovite nas ili pokušajte ponovo za par minuta.',
     sending: 'Šaljem zahtev…', send: 'Pošalji zahtev i vidi cenu',
@@ -122,6 +123,7 @@ const TXT = {
     needRoute: 'Please calculate the route distance first.',
     errName: 'Please enter your name (at least 2 letters).',
     errPhone: 'Please enter a valid phone number (at least 8 digits).',
+    errMoveDate: 'Choose today or a future moving date.',
     errSend: 'Sending failed. Check your connection and try again.',
     errDb: 'Sending is not possible right now. Please call us or try again in a few minutes.',
     sending: 'Sending…', send: 'Send request and see the price',
@@ -175,6 +177,7 @@ const TXT = {
     needRoute: 'Сначала рассчитайте маршрут.',
     errName: 'Введите имя (минимум 2 буквы).',
     errPhone: 'Введите правильный номер телефона (минимум 8 цифр).',
+    errMoveDate: 'Выберите сегодняшнюю или будущую дату переезда.',
     errSend: 'Не удалось отправить. Проверьте интернет и попробуйте ещё раз.',
     errDb: 'Отправка сейчас невозможна. Позвоните нам или попробуйте через несколько минут.',
     sending: 'Отправляю…', send: 'Отправить заявку и узнать цену',
@@ -720,11 +723,20 @@ function calculate(t = T) {
   if (!hasCargo) total = 0;
   return { volume, itemCount, catCounts, hasCargo, isTruck, vehicle, cap, trips, km, pct, callUs, lines, total };
 }
+const LEAD_SOURCES = new Set(['google', 'instagram', 'ai', 'brendirano_vozilo', 'preporuka']);
+function belgradeToday() {
+  const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Belgrade', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+  const val = key => parts.find(p => p.type === key).value;
+  return val('year') + '-' + val('month') + '-' + val('day');
+}
+function updateLeadDateMin() { $('#leadDate').min = belgradeToday(); }
 function leadDetails(r) {
   const fl = p => ({ sprat: Number(p.floor) >= 7 ? '7+' : Number(p.floor), lift: !!p.lift });
   const size = SPACE_SIZES.find(s => s[0] === state.size);
   return {
     jezik: LANG,
+    datum_selidbe: $('#leadDate').value || null,
+    izvor_upita: LEAD_SOURCES.has($('#leadSource').value) ? $('#leadSource').value : null,
     usluga: state.mode === 'kombi' ? 'Samo kombi sa vozačem' : 'Selidba sa ekipom',
     prostor: TXT.sr.types[state.type] || null,
     velicina: size ? TXT.sr.sizes[size[0]] : null,
@@ -1084,14 +1096,16 @@ function setSubmitting(on) {
 async function submitLead(e) {
   e.preventDefault();
   if (state.submitting) return;
-  const nameEl = $('#leadName'), phoneEl = $('#leadPhone');
-  nameEl.classList.remove('invalid'); phoneEl.classList.remove('invalid');
+  const nameEl = $('#leadName'), phoneEl = $('#leadPhone'), dateEl = $('#leadDate');
+  nameEl.classList.remove('invalid'); phoneEl.classList.remove('invalid'); dateEl.classList.remove('invalid');
+  updateLeadDateMin();
   showFormMsg(null);
   const r = calculate();
   if (!r.hasCargo) { toast(T.needItems); $('#inventory').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
   if (state.distance == null) { toast(T.needRoute); $('#mapStage').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
   if (nameEl.value.trim().length < 2) { nameEl.classList.add('invalid'); nameEl.focus(); showFormMsg('err', T.errName); return; }
   if (phoneEl.value.replace(/\D/g, '').length < 8) { phoneEl.classList.add('invalid'); phoneEl.focus(); showFormMsg('err', T.errPhone); return; }
+  if (dateEl.validity.badInput || (dateEl.value && (dateEl.value < dateEl.min || !dateEl.validity.valid))) { dateEl.classList.add('invalid'); dateEl.focus(); showFormMsg('err', T.errMoveDate); return; }
   if ($('#leadWebsite').value) { onSubmitSuccess(r); return; }
   if (!db) { showFormMsg('err', T.errDb); return; }
   setSubmitting(true);
@@ -1149,6 +1163,7 @@ function openLead() {
   $('#leadCare').hidden = !$('#careList').children.length;
   $('#toast').classList.remove('show');
   showFormMsg(null);
+  updateLeadDateMin();
   showDialog('leadModal', $('#leadName').value.trim() ? '#leadPhone' : '#leadName');
 }
 const closeLead = () => hideDialog('leadModal');
@@ -1156,7 +1171,7 @@ function resetAll() {
   state = freshState();
   lastQuote = null;
   clearSaved();
-  ['leadName', 'leadPhone', 'leadWebsite', 'manualKm'].forEach(id => { $('#' + id).value = ''; $('#' + id).classList.remove('invalid'); });
+  ['leadName', 'leadPhone', 'leadDate', 'leadSource', 'leadWebsite', 'manualKm'].forEach(id => { $('#' + id).value = ''; $('#' + id).classList.remove('invalid'); });
   $('#manualKmWrap').hidden = true;
   leadAutoOpened = false;
   showFormMsg(null);
@@ -1242,8 +1257,9 @@ function bindCalc() {
     const b = e.target.closest('[data-box]'); if (!b) return;
     state.boxType = b.dataset.box; renderPackaging(); update();
   });
+  updateLeadDateMin();
   $('#leadForm').addEventListener('submit', submitLead);
-  ['leadName', 'leadPhone'].forEach(id => $('#' + id).addEventListener('input', e => e.target.classList.remove('invalid')));
+  ['leadName', 'leadPhone', 'leadDate'].forEach(id => $('#' + id).addEventListener('input', e => e.target.classList.remove('invalid')));
   $('#modalClose').addEventListener('click', closeModal);
   $('#successModal').addEventListener('click', e => { if (e.target.id === 'successModal') closeModal(); });
   $$('[data-open-lead]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); openLead(); }));
@@ -1404,4 +1420,30 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollFx();
   initDb();
 });
+})();
+
+
+/* Native details navigation: close peer menus/outside, keep keyboard focus predictable. */
+(function () {
+  function setupNavigation() {
+    const menu = Array.from(document.querySelectorAll('.ps-nav-dropdown'));
+    if (!menu.length) return;
+    const close = (d) => { d.open = false; };
+    document.addEventListener('click', (e) => {
+      for (const d of menu) if (d.open && !d.contains(e.target)) close(d);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape') return;
+      for (const d of menu) if (d.open) { close(d); d.querySelector('summary')?.focus(); }
+    });
+    for (const d of menu) {
+      d.addEventListener('toggle', () => { if(d.open) for (const other of menu) if(other!==d && other.open) close(other); });
+      d.querySelectorAll('a').forEach(a => {
+        try { if (new URL(a.href).pathname===location.pathname && !new URL(a.href).hash) a.setAttribute('aria-current','page'); } catch (_) {}
+        a.addEventListener('click', () => close(d));
+      });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setupNavigation);
+  else setupNavigation();
 })();
