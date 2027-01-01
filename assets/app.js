@@ -85,7 +85,7 @@ const TXT = {
       kombiOnly: 'Samo prevoz – nošenje nije uključeno'
     },
     boxNames: { kutija: 'standardne kutije', velikakutija: 'velike kutije', garderober: 'garderober kutije' },
-    rev: { loading: 'Učitavam recenzije sa Google-a…', none: 'Recenzije trenutno nisu dostupne – pogledajte ih direktno na Google-u.', count: n => `${n} recenzija na Google-u` },
+    rev: { loading: 'Učitavam recenzije sa Google-a…', none: 'Pogledajte iskustva naših klijenata direktno na Google profilu.', count: n => `${n} recenzija na Google-u` },
     stepsSpace: 'Prostor'
   },
   en: {
@@ -139,7 +139,7 @@ const TXT = {
       kombiOnly: 'Transport only – carrying not included'
     },
     boxNames: { kutija: 'standard boxes', velikakutija: 'large boxes', garderober: 'wardrobe boxes' },
-    rev: { loading: 'Loading reviews from Google…', none: 'Reviews are not available right now – see them directly on Google.', count: n => `${n} reviews on Google` },
+    rev: { loading: 'Loading reviews from Google…', none: 'Read our customers’ reviews directly on our Google profile.', count: n => `${n} reviews on Google` },
     stepsSpace: 'Space'
   },
   ru: {
@@ -193,7 +193,7 @@ const TXT = {
       kombiOnly: 'Только перевозка – подъём не включён'
     },
     boxNames: { kutija: 'стандартные коробки', velikakutija: 'большие коробки', garderober: 'гардеробные коробки' },
-    rev: { loading: 'Загружаю отзывы из Google…', none: 'Отзывы сейчас недоступны – посмотрите их прямо в Google.', count: n => `${n} отзывов в Google` },
+    rev: { loading: 'Загружаю отзывы из Google…', none: 'Прочитайте отзывы наших клиентов непосредственно в профиле Google.', count: n => `${n} отзывов в Google` },
     stepsSpace: 'Помещение'
   }
 };
