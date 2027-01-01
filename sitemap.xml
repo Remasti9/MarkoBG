@@ -210,4 +210,380 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/blog/razborka-i-sborka-mebeli/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/blog/demontaza-i-montaza-namestaja/"/>
   </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/kalkulator-cene-selidbe/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/kalkulator-cene-selidbe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/kalkulyator-stoimosti-pereezda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/kalkulator-cene-selidbe/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/en/moving-cost-calculator/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/kalkulator-cene-selidbe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/kalkulyator-stoimosti-pereezda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/kalkulator-cene-selidbe/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/ru/kalkulyator-stoimosti-pereezda/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/kalkulator-cene-selidbe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/kalkulyator-stoimosti-pereezda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/kalkulator-cene-selidbe/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/skladistenje-stvari-beograd/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/skladistenje-stvari-beograd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/storage-belgrade/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/hranenie-veshchey-belgrad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/skladistenje-stvari-beograd/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/en/storage-belgrade/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/skladistenje-stvari-beograd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/storage-belgrade/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/hranenie-veshchey-belgrad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/skladistenje-stvari-beograd/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/ru/hranenie-veshchey-belgrad/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/skladistenje-stvari-beograd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/storage-belgrade/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/hranenie-veshchey-belgrad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/skladistenje-stvari-beograd/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/cenovnik/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/cenovnik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-prices/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/ceny-pereezdov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/cenovnik/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/en/moving-prices/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/cenovnik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-prices/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/ceny-pereezdov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/cenovnik/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/ru/ceny-pereezdov/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/cenovnik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-prices/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/ceny-pereezdov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/cenovnik/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-dorcol/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/selidbe-dorcol/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-dorcol/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/pereezdy-dorchol/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/selidbe-dorcol/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/en/moving-dorcol/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/selidbe-dorcol/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-dorcol/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/pereezdy-dorchol/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/selidbe-dorcol/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/ru/pereezdy-dorchol/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/selidbe-dorcol/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-dorcol/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/pereezdy-dorchol/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/selidbe-dorcol/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-stari-grad/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-vracar/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-vozdovac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-novi-beograd/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-zemun/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-zvezdara/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-palilula/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-savski-venac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-cukarica/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-rakovica/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-grocka/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-surcin/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-obrenovac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-lazarevac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-mladenovac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-barajevo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-sopot/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-banovo-brdo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-zarkovo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-cerak/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-sremcica/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-karaburma/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-mirijevo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-borca/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-krnjaca/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-batajnica/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-altina/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-bezanijska-kosa/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-ledine/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-banjica/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-vidikovac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-miljakovac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-senjak/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-novi-sad/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-nis/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-kragujevac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-subotica/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-pancevo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-novi-pazar/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-cacak/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-zrenjanin/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-smederevo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-leskovac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-kraljevo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-valjevo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-vranje/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-krusevac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-sabac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-uzice/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-pozarevac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-sombor/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-sremska-mitrovica/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-pirot/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-jagodina/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-zajecar/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-kikinda/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-vrsac/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-bor/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/selidbe-beograd-opstine/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/selidbe-beograd-opstine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-belgrade-areas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/pereezdy-rayony-belgrada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/selidbe-beograd-opstine/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/en/moving-belgrade-areas/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/selidbe-beograd-opstine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-belgrade-areas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/pereezdy-rayony-belgrada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/selidbe-beograd-opstine/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/ru/pereezdy-rayony-belgrada/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/selidbe-beograd-opstine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/moving-belgrade-areas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/pereezdy-rayony-belgrada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/selidbe-beograd-opstine/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/medjugradske-selidbe-srbija/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/medjugradske-selidbe-srbija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/intercity-moving-serbia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/mezhdugorodnie-pereezdy-serbiya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/medjugradske-selidbe-srbija/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/en/intercity-moving-serbia/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/medjugradske-selidbe-srbija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/intercity-moving-serbia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/mezhdugorodnie-pereezdy-serbiya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/medjugradske-selidbe-srbija/"/>
+  </url>
+  <url>
+    <loc>https://beograd-selidbe.rs/ru/mezhdugorodnie-pereezdy-serbiya/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://beograd-selidbe.rs/medjugradske-selidbe-srbija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beograd-selidbe.rs/en/intercity-moving-serbia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beograd-selidbe.rs/ru/mezhdugorodnie-pereezdy-serbiya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beograd-selidbe.rs/medjugradske-selidbe-srbija/"/>
+  </url>
 </urlset>
